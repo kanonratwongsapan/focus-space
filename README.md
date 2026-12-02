@@ -34,10 +34,7 @@
    - นาฬิกาสมาธิ 25 นาที คำนวณเวลาจาก `Date.now()` ป้องกันเวลาคลาดเคลื่อนเมื่อสลับหน้าจอ
    - เมื่อโฟกัสครบเวลา ดอกไม้เบ่งบานสมบูรณ์จะถูกเก็บเกี่ยวไปบันทึกสะสมลงในสวนสถิติ (`GardenStats`)
 
-5. **📧 Security Password Reset via Resend Email Service**:
-   - ระบบขอรหัสยืนยันความปลอดภัย OTP 6 หลัก (อายุ 10 นาที) ส่งตรงไปยังอีเมลผู้ใช้ผ่าน Resend API
-
-6. **📱 Botanical Glassmorphism Responsive UI**:
+5. **📱 Botanical Glassmorphism Responsive UI**:
    - ดีไซน์กระจกพาสเทลสบายตา พร้อมแถบลอยทรงแคปซูล (Mobile Dock Bar) แสดงผลพอดีขอบจอมือถือ 100%
 
 ---
